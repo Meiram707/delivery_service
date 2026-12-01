@@ -1,0 +1,36 @@
+﻿[2026-12-01 10:16:07] IOException: Синтаксическая ошибка в имени файла, имени папки или метке тома. : 'C:\Users\2510-1\Desktop\Lab14Delivery\--map:'.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamReader.ValidateArgsAndOpenPath(String path, Int32 bufferSize)
+   at System.IO.StreamReader..ctor(String path)
+   at Program.<Main>$(String[] args) in C:\Users\2510-1\Desktop\Lab14Delivery\Program.cs:line 87
+[2026-12-01 10:18:14] IOException: Синтаксическая ошибка в имени файла, имени папки или метке тома. : 'C:\Users\2510-1\Desktop\Lab14Delivery\--map:'.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamReader.ValidateArgsAndOpenPath(String path, Int32 bufferSize)
+   at System.IO.StreamReader..ctor(String path)
+   at Program.<Main>$(String[] args) in C:\Users\2510-1\Desktop\Lab14Delivery\Program.cs:line 87
+[2026-12-01 10:18:21] IOException: Синтаксическая ошибка в имени файла, имени папки или метке тома. : 'C:\Users\2510-1\Desktop\Lab14Delivery\--map:'.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamReader.ValidateArgsAndOpenPath(String path, Int32 bufferSize)
+   at System.IO.StreamReader..ctor(String path)
+   at Program.<Main>$(String[] args) in C:\Users\2510-1\Desktop\Lab14Delivery\Program.cs:line 87
+[2026-12-01 10:29:35] IOException: Синтаксическая ошибка в имени файла, имени папки или метке тома. : 'C:\Users\2510-1\Desktop\Lab14Delivery\--map:'.
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)
+   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable`1 unixCreateMode)
+   at System.IO.StreamReader.ValidateArgsAndOpenPath(String path, Int32 bufferSize)
+   at System.IO.StreamReader..ctor(String path)
+   at Program.<Main>$(String[] args) in C:\Users\2510-1\Desktop\Lab14Delivery\Program.cs:line 87
+[2026-12-01 10:32:07] InvalidOperationException: проверка журнала
+ причина: IOException: диск недоступен
+   at FileCommands.<>c.<Register>b__0_2(String[] _) in C:\Users\2510-1\Desktop\Lab14Delivery\UI\FileCommands.cs:line 65
+   at ConsoleMenu.Execute(String line) in C:\Users\2510-1\Desktop\Lab14Delivery\UI\ConsoleMenu.cs:line 56

@@ -1,0 +1,56 @@
+﻿[
+  {
+    "Recipient": "Айгерим",
+    "City": "Алматы",
+    "WeightKg": 2.5,
+    "Value": 1200
+  },
+  {
+    "Recipient": "Данияр",
+    "City": "Алматы",
+    "WeightKg": 4.0,
+    "Value": 300
+  },
+  {
+    "Recipient": "Жанна",
+    "City": "Шымкент",
+    "WeightKg": 1.5,
+    "Value": 500
+  },
+  {
+    "Recipient": "Ерлан",
+    "City": "Павлодар",
+    "WeightKg": 6.0,
+    "Value": 440
+  },
+  {
+    "Recipient": "Тимур",
+    "City": "Ташкент",
+    "WeightKg": 3.0,
+    "Value": 1900
+  },
+  {
+    "Recipient": "Мадина",
+    "City": "Алматы",
+    "WeightKg": 1.0,
+    "Value": 300
+  },
+  {
+    "Recipient": "Динара",
+    "City": "Павлодар",
+    "WeightKg": 1.5,
+    "Value": 400
+  },
+  {
+    "Recipient": "Айгерим",
+    "City": "Алматы",
+    "WeightKg": 2.5,
+    "Value": 100
+  },
+  {
+    "Recipient": "Ержан",
+    "City": "Алматы",
+    "WeightKg": 7,
+    "Value": 100
+  }
+]

@@ -1,0 +1,16 @@
+# ЛР13: исключения и файлы.
+# Перед запуском удалите data/shipments.db.csv и папки logs, reports (база и журнал начнутся с нуля).
+# Запуск: dotnet run -- data/demo13.txt
+list
+import data/import13.csv
+import data/nope.csv
+report city
+export city reports/city.csv
+export status reports/status.csv
+export money reports/x.csv
+page abc
+crash
+import data/import13.csv --strict
+log 2
+log
+exit

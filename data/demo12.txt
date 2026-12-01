@@ -1,0 +1,33 @@
+# ЛР12: сценарий проверки отчётов.
+# Перед запуском удалите data/shipments.db.csv, чтобы база началась с пяти демо-посылок.
+# Запуск: dotnet run -- data/demo12.txt
+add Стандарт Лаура Алматы 2.0 600
+add Экспресс Сауле Алматы 1.0 300
+add Стандарт Айгерим Алматы 1.0 100
+send TRK-0001 C-01
+send TRK-0002 auto
+send TRK-0004 auto
+send TRK-0003 C-02
+deliver TRK-0003
+list
+report city
+report status
+couriers
+report couriers
+page 1
+page 2
+page 3
+page 2 4
+page 0
+report top
+report top 2
+report money
+filter city=Алматы
+filter status=InTransit kg=2..9.5
+filter days=1..2
+filter kg=5..2
+filter price=100
+filter kg
+report top
+report top 1
+exit

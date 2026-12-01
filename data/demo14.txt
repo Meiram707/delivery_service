@@ -1,0 +1,32 @@
+# ЛР14: сценарий защиты, 3 минуты.
+# Перед запуском удалите data/shipments.db.csv и папки logs, reports (иначе числа будут другими).
+# Запуск: dotnet run -- data/demo14.txt
+# модули 1-2: классы, наследование, полиморфизм (у каждого вида своя стоимость и свой срок)
+list
+add Экспресс Мадина Алматы 1.0 300
+add Хрупкая Динара Павлодар 1.5 400 40000
+sort cost desc
+# модуль 2: интерфейс-стратегия выбора курьера, события Dispatched/Delivered, уведомления
+strategy least
+send TRK-0001 auto
+send TRK-0004 auto
+couriers
+deliver TRK-0001
+channels
+history TRK-0001
+# модуль 3: исключения с понятным текстом (меню различает ошибки ввода и ошибки программы)
+send TRK-0099 C-01
+send TRK-0002 C-02
+add Стандарт Берик Алматы 40 100
+page abc
+# модуль 3: файлы, LINQ-отчёты, безопасная запись
+import data/import13.csv
+report city
+report couriers
+filter city=Алматы kg=1..9.5
+export city reports/city.csv
+export json reports/all.json
+# журнал: намеренная внутренняя ошибка
+crash
+log 1
+exit

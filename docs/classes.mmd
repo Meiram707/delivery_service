@@ -1,0 +1,144 @@
+classDiagram
+    class CityStats
+    <<record>> CityStats
+    class CollectionExtensions
+    <<static>> CollectionExtensions
+    class ConsoleMenu
+    ConsoleMenu --> "1" IErrorLog : Log
+    class Courier
+    IEntity <|.. Courier
+    class CourierLoad
+    <<record>> CourierLoad
+    CourierLoad --> "1" Courier : Courier
+    class CourierLoadEventArgs
+    EventArgs <|-- CourierLoadEventArgs
+    CourierLoadEventArgs --> "1" Courier : Courier
+    class CourierOverloadedException
+    DeliveryException <|-- CourierOverloadedException
+    class CourierWork
+    <<record>> CourierWork
+    CourierWork --> "1" Courier : Courier
+    class CsvShipmentStore
+    IShipmentStore <|.. CsvShipmentStore
+    class DataFormatException
+    DeliveryException <|-- DataFormatException
+    class DelegateSelector
+    ICourierSelector <|.. DelegateSelector
+    class DeliveryCommands
+    <<static>> DeliveryCommands
+    class DeliveryEventArgs
+    EventArgs <|-- DeliveryEventArgs
+    DeliveryEventArgs --> "1" Shipment : Shipment
+    DeliveryEventArgs --> "1" Courier : Courier
+    class DeliveryException
+    Exception <|-- DeliveryException
+    class DeliveryService
+    DeliveryService --> "1" ICourierSelector : Selector
+    DeliveryService --> "*" Shipment : Shipments
+    DeliveryService --> "*" Courier : Couriers
+    class DemoData
+    <<static>> DemoData
+    class EmailChannel
+    INotificationChannel <|.. EmailChannel
+    class EntityNotFoundException
+    DeliveryException <|-- EntityNotFoundException
+    class ErrorLog
+    IErrorLog <|.. ErrorLog
+    class ExpressShipment
+    Shipment <|-- ExpressShipment
+    class ExtraService
+    <<record>> ExtraService
+    class FileCommands
+    <<static>> FileCommands
+    class FirstFitSelector
+    ICourierSelector <|.. FirstFitSelector
+    class FragileShipment
+    StandardShipment <|-- FragileShipment
+    IInsurable <|.. FragileShipment
+    class IClock
+    <<interface>> IClock
+    class ICourierSelector
+    <<interface>> ICourierSelector
+    class IEntity
+    <<interface>> IEntity
+    class IErrorLog
+    <<interface>> IErrorLog
+    class IInsurable
+    <<interface>> IInsurable
+    class ImportResult
+    <<record>> ImportResult
+    ImportResult --> "*" Shipment : Imported
+    ImportResult --> "*" DataFormatException : Errors
+    class InMemoryRepository~T~
+    IRepository~T~ <|.. InMemoryRepository~T~
+    class INotificationChannel
+    <<interface>> INotificationChannel
+    class InternationalShipment
+    Shipment <|-- InternationalShipment
+    IInsurable <|.. InternationalShipment
+    class InvalidOrderLineException
+    DeliveryException <|-- InvalidOrderLineException
+    class IPayable
+    <<interface>> IPayable
+    class IRepository~T~
+    <<interface>> IRepository~T~
+    class IShipmentStore
+    <<interface>> IShipmentStore
+    class JsonShipmentStore
+    IShipmentStore <|.. JsonShipmentStore
+    class LeastLoadedSelector
+    ICourierSelector <|.. LeastLoadedSelector
+    class LoadResult~T~
+    <<record>> LoadResult~T~
+    class MenuCommand
+    <<record>> MenuCommand
+    class NoCourierAvailableException
+    DeliveryException <|-- NoCourierAvailableException
+    class NotFoundException
+    DeliveryException <|-- NotFoundException
+    class Notification
+    <<record>> Notification
+    class NotificationCenter
+    class Parsers
+    <<static>> Parsers
+    class Range~T~
+    class RecipientStats
+    <<record>> RecipientStats
+    class ReportCommands
+    <<static>> ReportCommands
+    class ReverseComparer~T~
+    class SafeFile
+    <<static>> SafeFile
+    class Shipment
+    <<abstract>> Shipment
+    IPayable <|.. Shipment
+    IEntity <|.. Shipment
+    Shipment --> "1" ShipmentStatus : Status
+    class ShipmentCsv
+    <<static>> ShipmentCsv
+    class ShipmentDto
+    <<record>> ShipmentDto
+    class ShipmentHistory
+    class ShipmentImportDto
+    <<record>> ShipmentImportDto
+    class ShipmentJson
+    <<static>> ShipmentJson
+    class ShipmentReports
+    <<static>> ShipmentReports
+    class ShipmentSorting
+    <<static>> ShipmentSorting
+    class ShipmentStatus
+    <<enumeration>> ShipmentStatus
+    class SmsChannel
+    INotificationChannel <|.. SmsChannel
+    class StandardShipment
+    Shipment <|-- StandardShipment
+    class StatusChangedEventArgs
+    EventArgs <|-- StatusChangedEventArgs
+    StatusChangedEventArgs --> "1" ShipmentStatus : OldStatus
+    StatusChangedEventArgs --> "1" ShipmentStatus : NewStatus
+    class SystemClock
+    IClock <|.. SystemClock
+    class ValidationException
+    DeliveryException <|-- ValidationException
+%% публичный set: DeliveryService.Selector — правило изменения обходится
